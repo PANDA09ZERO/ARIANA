@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Para Ari 💖</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(160deg, #ffe6f0, #fff0f5 50%, #ffe0ee);
+      color: #333;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      overflow-x: hidden;
+      touch-action: manipulation;
+    }
+
+    /* ===== CORAZONES FLOTANTES ===== */
+    .hearts { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+    .hearts span {
+      position: absolute;
+      bottom: -40px;
+      font-size: 1.4rem;
+      opacity: 0;
+      animation: subir linear infinite;
+    }
+    @keyframes subir {
+      0%   { transform: translateY(0) rotate(0); opacity: 0; }
+      15%  { opacity: 0.8; }
+      85%  { opacity: 0.6; }
+      100% { transform: translateY(-105vh) rotate(30deg); opacity: 0; }
+    }
+
+    /* ===== TARJETA CENTRAL ===== */
+    .hub {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 430px;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 28px;
+      box-shadow: 0 14px 40px rgba(252, 107, 162, 0.28);
+      padding: 28px 20px 24px;
+      text-align: center;
+      animation: aparecer 0.8s ease both;
+    }
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(20px) scale(0.96); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    .emoji-hero { font-size: 3.4rem; animation: latido 1.2s ease-in-out infinite; }
+    @keyframes latido {
+      0%, 100% { transform: scale(1); }
+      50%      { transform: scale(1.15); }
+    }
+
+    h1 {
+      font-size: 2rem;
+      color: #ff4d88;
+      font-weight: 700;
+      margin: 8px 0 4px;
+      text-shadow: 2px 2px 10px rgba(255, 77, 136, 0.25);
+    }
+    .sub { color: #777; font-size: 0.95rem; margin-bottom: 6px; }
+
+    /* ===== TARJETAS DE REGALOS ===== */
+    .regalos { display: grid; gap: 12px; }
+
+    .regalo {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      padding: 16px 18px;
+      background: #fff;
+      border: 2px solid #ffe0ee;
+      border-radius: 20px;
+      text-decoration: none;
+      color: #444;
+      text-align: left;
+      box-shadow: 0 6px 16px rgba(252, 107, 162, 0.15);
+      transition: transform 0.18s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      touch-action: manipulation;
+    }
+    .regalo:hover, .regalo:active {
+      transform: scale(1.03);
+      border-color: #ff85a2;
+      box-shadow: 0 10px 22px rgba(252, 107, 162, 0.3);
+    }
+
+    .regalo .icono {
+      font-size: 2rem;
+      min-width: 46px;
+      text-align: center;
+    }
+    .regalo .info { flex: 1; }
+    .regalo .info b { display: block; font-size: 1.05rem; color: #ff4d88; }
+    .regalo .info span { font-size: 0.8rem; color: #999; }
+    .regalo .flecha { font-size: 1.1rem; color: #ff85a2; }
+
+    .regalo.principal {
+      background: linear-gradient(135deg, #ff85a2, #ff4d88);
+      border: none;
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(255, 77, 136, 0.4);
+    }
+    .regalo.principal .info b { color: #fff; }
+    .regalo.principal .info span { color: rgba(255,255,255,0.85); }
+    .regalo.principal .flecha { color: #fff; }
+
+    footer {
+      margin-top: 18px;
+      font-size: 0.78rem;
+      color: #bbb;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Corazones flotantes -->
+  <div class="hearts" id="hearts"></div>
+
+  <main class="hub">
+    <div class="emoji-hero">💖</div>
+    <h1>Para Ari</h1>
+    <p class="sub">Todo esto lo hice pensando en ti</p>
+
+    <nav class="regalos">
+      <a class="regalo principal" href="piropos.html">
+        <span class="icono">💘</span>
+        <span class="info"><b>Piropos</b><span>Empezar aquí...</span></span>
+        <span class="flecha">›</span>
+      </a>
+      <a class="regalo" href="ramo/index.html">
+        <span class="icono">🌸</span>
+        <span class="info"><b>Ramo de flores</b><span>Un ramo que puedes tocar</span></span>
+        <span class="flecha">›</span>
+      </a>
+      </a>
+      <a class="regalo" href="ultimos_juegos/index3.html">
+        <span class="icono">🎮</span>
+        <span class="info"><b>Jueguitos</b><span>Culebrita, tetris, rompecabezas...</span></span>
+        <span class="flecha">›</span>
+      </a>
+    </nav>
+
+    <footer>Hecho con ❤️ para ti</footer>
+  </main>
+
+<script>
+  // Corazones flotantes
+  const emojis = ['💖', '💕', '💗', '💘', '🌸'];
+  function crearCorazon() {
+    const hearts = document.getElementById('hearts');
+    const span = document.createElement('span');
+    span.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    span.style.left = Math.random() * 100 + 'vw';
+    span.style.fontSize = (1 + Math.random() * 1.6) + 'rem';
+    span.style.animationDuration = (6 + Math.random() * 6) + 's';
+    span.style.animationDelay = (Math.random() * 4) + 's';
+    hearts.appendChild(span);
+    setTimeout(() => span.remove(), 15000);
+  }
+
+  for (let i = 0; i < 18; i++) crearCorazon();
+  setInterval(crearCorazon, 1200);
+</script>
+</body>
+</html>

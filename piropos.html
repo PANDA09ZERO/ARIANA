@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <link rel="stylesheet" href="stilos.css">
+  <title>Piropos para mi mujer</title>
+</head>
+<body>
+  <!-- Fondo decorativo -->
+<div class="fondos">
+  <img src="img/stch.png" class="fondo-img izq img1" alt="">
+  <img src="img/stch2.png" class="fondo-img izq img2" alt="">
+  <img src="img/stch3.png" class="fondo-img der img3" alt="">
+  <img src="img/stch4.png" class="fondo-img der img4" alt="">
+  <img src="img/stch5.png" class="fondo-img der img5" alt="">
+  <img src="img/stch6.png" class="fondo-img der img6" alt="">
+  <img src="img/stch7.png" class="fondo-img der img7" alt="">
+  <img src="img/stechh.png" class="fondo-img der img8" alt="">
+   </div>
+
+  <main class="contenido">
+    <h1>Cómo tas Codazon? :3</h1>
+    <div class="emoji">❤️</div>
+    <button onclick="mostrarMensaje()">Ver piropo</button>
+    <div id="mensaje" class="mensaje"></div>
+    <a class="volver" href="index.html">⬅ Volver al inicio</a>
+  </main>
+
+<script>
+const mensajes = [
+    "No soy mago, pero contigo todo se convierte en magia.",
+    "Si fueras multa, te pagaría gustoso con besos... ya sabes donde 7w7.",
+    "Si fueras examen, me prepararía toda la noche.",
+    "Dicen que el dinero no compra la felicidad, pero me alcanza para invitarte una pizza.",
+    "Si fueras canción, estarías en loop todo el día en mi cabeza.",
+    "¿Me prestas un mapa? Porque me pierdo en tu sonrisa.",
+    "Tú no eres café, pero me quitas el sueño.",
+    "Oye, ¿tienes fuego? Porque con una mirada ya me prendiste grrr.",
+    "Si fueras aplicación, serías mi favorita en el inicio.",
+    "Eres como el WiFi… cuando te vas, me quedo sin señal.",
+    "No soy reloj, pero contigo quiero a todas horas 7w7.",
+    "Dicen que el que ríe último… no entendió el chiste, pero contigo me da igual, yo solo quiero reír.",
+    "no eres el sol pero dios, como me derrites.",
+    "Si fueras pecado, ya estaría confesándome todos los días.",
+    "quiero escucharte susurrar mi nombre en voz bajita al oído.",
+    "Tú no eres calor, pero uff cómo me subes la temperatura.",
+    "Si fueras sueño, nunca pondría la alarma.",
+    "si fueras chicle, te masticaría todo el día.",
+    "Si fueras aplicación, serías premium y yo pagaría la suscripción de por vida.",
+    "cada que sonries te ves tan hermosa dios mio.",
+    "no eres wifi, pero me tienes bien conectado.",
+    "Si fueras verano, yo sería tu playa.",
+    "Si fueras postre, te pediría doble porción.",
+    "nena fueras un virus… ya me infectaste el corazón.",
+    "Dicen que lo bueno tarda, pero tú llegaste justo a tiempo.",
+    "Si fueras tentación, contigo ni siquiera intentaría resistirme. 😏",
+    "No sé qué tienen tus labios, pero tengo unas ganas tremendas de descubrirlo.",
+    "Tú sigue mirándome así y luego no me culpes por querer acercarme. 7w7",
+    "¿Sabes qué combina demasiado bien contigo? Mis brazos alrededor de ti.",
+    "No sé qué está más peligroso: tu mirada o lo que provoca en mí grr.",
+    "Si pudiera pedirte una cosa ahora mismo, sería un beso… y probablemente otro después.",
+    "No sé qué me gusta más: besarte o las ganas que me quedan de volver a hacerlo.",
+    "Contigo tengo un problema: te veo y automáticamente quiero acercarme más. 😏"
+];
+
+let indice = 0;
+
+function mostrarMensaje() {
+  const mensajeDiv = document.getElementById("mensaje");
+  const imagenes = document.querySelectorAll(".fondo-img");
+
+  // Mostrar piropo
+  mensajeDiv.textContent = mensajes[indice];
+  mensajeDiv.classList.remove("mostrar");
+  setTimeout(() => {
+    mensajeDiv.classList.add("mostrar");
+  }, 50);
+
+  // Quitar animación previa en todas las imágenes
+  imagenes.forEach(img => img.classList.remove("animacion-extra"));
+
+  // Activar animación en una imagen (va rotando)
+  const imagenActual = imagenes[indice % imagenes.length];
+  imagenActual.classList.add("animacion-extra");
+
+  // Reiniciar índice
+  indice++;
+  if (indice >= mensajes.length) {
+    indice = 0; 
+  }
+}
+
+</script>
+
+</body>
+</html>

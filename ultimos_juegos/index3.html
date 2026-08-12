@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Jueguitos para ti 🎮</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: "Poppins", sans-serif;
+      background: linear-gradient(160deg, #ffe6f0, #fff0f5 50%, #ffe0ee);
+      color: #333;
+      min-height: 100dvh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 16px;
+      overflow-x: hidden;
+      touch-action: manipulation;
+    }
+
+    .wrap {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 430px;
+      background: rgba(255, 255, 255, 0.78);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-radius: 28px;
+      box-shadow: 0 14px 40px rgba(252, 107, 162, 0.28);
+      padding: 28px 20px 24px;
+      text-align: center;
+      animation: aparecer 0.8s ease both;
+    }
+    @keyframes aparecer {
+      from { opacity: 0; transform: translateY(20px) scale(0.96); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+
+    h1 {
+      font-size: 1.9rem;
+      color: #ff4d88;
+      font-weight: 700;
+      margin-bottom: 4px;
+      text-shadow: 2px 2px 10px rgba(255, 77, 136, 0.25);
+    }
+    .sub { color: #777; font-size: 0.92rem; margin-bottom: 22px; }
+
+    .button-group { display: grid; gap: 12px; }
+
+    .juego {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      width: 100%;
+      padding: 16px 18px;
+      background: #fff;
+      border: 2px solid #ffe0ee;
+      border-radius: 20px;
+      text-decoration: none;
+      color: #444;
+      text-align: left;
+      box-shadow: 0 6px 16px rgba(252, 107, 162, 0.15);
+      transition: transform 0.18s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+      touch-action: manipulation;
+    }
+    .juego:hover, .juego:active {
+      transform: scale(1.03);
+      border-color: #ff85a2;
+      box-shadow: 0 10px 22px rgba(252, 107, 162, 0.3);
+    }
+    .juego .icono { font-size: 2rem; min-width: 46px; text-align: center; }
+    .juego .info { flex: 1; text-align: left; }
+    .juego .info b { display: block; font-size: 1.05rem; color: #ff4d88; }
+    .juego .info span { font-size: 0.8rem; color: #999; }
+    .juego .flecha { font-size: 1.1rem; color: #ff85a2; }
+
+    .juego.principal {
+      background: linear-gradient(135deg, #ff85a2, #ff4d88);
+      border: none;
+      color: #fff;
+      box-shadow: 0 10px 24px rgba(255, 77, 136, 0.4);
+    }
+    .juego.principal .info b { color: #fff; }
+    .juego.principal .info span { color: rgba(255,255,255,0.85); }
+    .juego.principal .flecha { color: #fff; }
+
+    .divisor {
+      margin: 22px 0 14px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: #bbb;
+      font-size: 0.8rem;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .divisor::before, .divisor::after {
+      content: "";
+      flex: 1;
+      height: 1px;
+      background: #ffe0ee;
+    }
+
+    .volver {
+      display: inline-block;
+      margin-top: 22px;
+      padding: 10px 24px;
+      background: #fff;
+      color: #ff4d88;
+      border: 2px solid #ff85a2;
+      border-radius: 30px;
+      text-decoration: none;
+      font-size: 0.95rem;
+      font-weight: 500;
+      transition: background 0.3s ease, color 0.3s ease, transform 0.2s ease;
+    }
+    .volver:hover { background: #ff4d88; color: #fff; transform: scale(1.05); }
+
+    /* ===== CORAZONES FLOTANTES ===== */
+    .hearts { position: fixed; inset: 0; z-index: 0; pointer-events: none; overflow: hidden; }
+    .hearts span {
+      position: absolute;
+      bottom: -40px;
+      font-size: 1.3rem;
+      opacity: 0;
+      animation: subir linear infinite;
+    }
+    @keyframes subir {
+      0%   { transform: translateY(0) rotate(0); opacity: 0; }
+      15%  { opacity: 0.8; }
+      85%  { opacity: 0.6; }
+      100% { transform: translateY(-105vh) rotate(30deg); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Corazones flotantes -->
+  <div class="hearts" id="hearts"></div>
+
+  <div class="wrap">
+    <h1>🎮 Jueguitos</h1>
+    <p class="sub">Elige el que prefieras 💕</p>
+
+    <div class="button-group">
+      <a class="juego principal" href="index.html">
+        <span class="icono">🐍</span>
+        <span class="info"><b>La Culebrita</b><span>Mini Stitch come los puntitos</span></span>
+        <span class="flecha">›</span>
+      </a>
+      <a class="juego" href="rompeCabezas.html">
+        <span class="icono">🧩</span>
+        <span class="info"><b>Rompecabezas</b><span>Arma la imagen de Stitch</span></span>
+        <span class="flecha">›</span>
+      </a>
+      <a class="juego" href="tetris.html">
+        <span class="icono">🎮</span>
+        <span class="info"><b>Tetris</b><span>Encaja las piezas</span></span>
+        <span class="flecha">›</span>
+      </a>
+    </div>
+
+    <a class="volver" href="../index.html">⬅ Volver al inicio</a>
+  </div>
+
+<script>
+  const emojis = ['💖', '💕', '💗', '🎮', '🌸'];
+  function crearCorazon() {
+    const hearts = document.getElementById('hearts');
+    const span = document.createElement('span');
+    span.textContent = emojis[Math.floor(Math.random() * emojis.length)];
+    span.style.left = Math.random() * 100 + 'vw';
+    span.style.fontSize = (1 + Math.random() * 1.4) + 'rem';
+    span.style.animationDuration = (6 + Math.random() * 6) + 's';
+    span.style.animationDelay = (Math.random() * 4) + 's';
+    hearts.appendChild(span);
+    setTimeout(() => span.remove(), 15000);
+  }
+  for (let i = 0; i < 15; i++) crearCorazon();
+  setInterval(crearCorazon, 1500);
+</script>
+</body>
+</html>

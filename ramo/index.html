@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <title> Flores para Ari</title>
+</head>
+<body>
+
+    <audio id="musica" loop preload="auto" src="polvodeestrellas.mp3"></audio>
+
+    <!-- Círculo pastel decorativo -->
+    <div class="circulo"></div>
+
+    <!-- Escena de flores (formas de la referencia, sin luces) -->
+    <div class="flowers">
+
+        <!-- Flor 1 -->
+        <div class="flower flower--1">
+            <div class="flower__leafs flower__leafs--1">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+                <div class="flower__line__leaf flower__line__leaf--5"></div>
+                <div class="flower__line__leaf flower__line__leaf--6"></div>
+            </div>
+        </div>
+
+        <!-- Flor 2 -->
+        <div class="flower flower--2" style="--petalo: #c9a7e8">
+            <div class="flower__leafs flower__leafs--2">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+        </div>
+
+        <!-- Flor 3 -->
+        <div class="flower flower--3" style="--petalo: #f9d36b">
+            <div class="flower__leafs flower__leafs--3">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+        </div>
+
+        <!-- Flor 4: blanco -->
+        <div class="flower flower--4" style="--petalo: #fdeee4">
+            <div class="flower__leafs flower__leafs--4">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+        </div>
+
+        <!-- Flor 5: rojo -->
+        <div class="flower flower--5" style="--petalo: #e86a6a">
+            <div class="flower__leafs flower__leafs--5">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+        </div>
+
+        <!-- Flor 6: naranja -->
+        <div class="flower flower--6" style="--petalo: #f5a65a">
+            <div class="flower__leafs flower__leafs--6">
+                <div class="flower__leaf flower__leaf--1"></div>
+                <div class="flower__leaf flower__leaf--2"></div>
+                <div class="flower__leaf flower__leaf--3"></div>
+                <div class="flower__leaf flower__leaf--4"></div>
+                <div class="flower__white-circle"></div>
+            </div>
+            <div class="flower__line">
+                <div class="flower__line__leaf flower__line__leaf--1"></div>
+                <div class="flower__line__leaf flower__line__leaf--2"></div>
+                <div class="flower__line__leaf flower__line__leaf--3"></div>
+                <div class="flower__line__leaf flower__line__leaf--4"></div>
+            </div>
+        </div>
+
+        <!-- Tallo largo -->
+        <div class="grow-ans" style="--d: 1.2s">
+            <div class="flower__g-long">
+                <div class="flower__g-long__top"></div>
+                <div class="flower__g-long__bottom"></div>
+            </div>
+        </div>
+
+        <!-- Pasto -->
+        <div class="growing-grass">
+            <div class="flower__grass flower__grass--1">
+                <div class="flower__grass--top"></div>
+                <div class="flower__grass--bottom"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+                <div class="flower__grass__overlay"></div>
+            </div>
+        </div>
+
+        <div class="growing-grass">
+            <div class="flower__grass flower__grass--2">
+                <div class="flower__grass--top"></div>
+                <div class="flower__grass--bottom"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--1"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--2"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--3"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--4"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--5"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--6"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--7"></div>
+                <div class="flower__grass__leaf flower__grass__leaf--8"></div>
+                <div class="flower__grass__overlay"></div>
+            </div>
+        </div>
+
+        <!-- Ramas derechas -->
+        <div class="grow-ans" style="--d: 2.4s">
+            <div class="flower__g-right flower__g-right--1">
+                <div class="leaf"></div>
+            </div>
+        </div>
+
+        <div class="grow-ans" style="--d: 2.8s">
+            <div class="flower__g-right flower__g-right--2">
+                <div class="leaf"></div>
+            </div>
+        </div>
+
+        <!-- Follaje frontal -->
+        <div class="grow-ans" style="--d: 2.8s">
+            <div class="flower__g-front">
+                <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--1"><div class="flower__g-front__leaf"></div></div>
+                <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--2"><div class="flower__g-front__leaf"></div></div>
+                <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--3"><div class="flower__g-front__leaf"></div></div>
+                <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--4"><div class="flower__g-front__leaf"></div></div>
+                <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--5"><div class="flower__g-front__leaf"></div></div>
+                <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--6"><div class="flower__g-front__leaf"></div></div>
+                <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--7"><div class="flower__g-front__leaf"></div></div>
+                <div class="flower__g-front__leaf-wrapper flower__g-front__leaf-wrapper--8"><div class="flower__g-front__leaf"></div></div>
+                <div class="flower__g-front__line"></div>
+            </div>
+        </div>
+
+        <div class="grow-ans" style="--d: 3.2s">
+            <div class="flower__g-fr">
+                <div class="leaf"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--1"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--2"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--3"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--4"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--5"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--6"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--7"></div>
+                <div class="flower__g-fr__leaf flower__g-fr__leaf--8"></div>
+            </div>
+        </div>
+
+        <!-- Grupos de hojas largas -->
+        <div class="long-g long-g--0">
+            <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d: 2.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d: 3.4s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+
+        <div class="long-g long-g--1">
+            <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d: 3.8s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--3"></div></div>
+        </div>
+
+        <div class="long-g long-g--2">
+            <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d: 4.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+
+        <div class="long-g long-g--3">
+            <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+
+        <div class="long-g long-g--4">
+            <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+
+        <div class="long-g long-g--5">
+            <div class="grow-ans" style="--d: 4s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+
+        <div class="long-g long-g--6">
+            <div class="grow-ans" style="--d: 4.2s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d: 4.4s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d: 4.6s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d: 4.8s"><div class="leaf leaf--3"></div></div>
+        </div>
+
+        <div class="long-g long-g--7">
+            <div class="grow-ans" style="--d: 3s"><div class="leaf leaf--0"></div></div>
+            <div class="grow-ans" style="--d: 3.2s"><div class="leaf leaf--1"></div></div>
+            <div class="grow-ans" style="--d: 3.5s"><div class="leaf leaf--2"></div></div>
+            <div class="grow-ans" style="--d: 3.6s"><div class="leaf leaf--3"></div></div>
+        </div>
+
+    </div>
+
+    <!-- Encabezado -->
+    <header class="header">
+        <p class="bienvenida">HOLA, HICE ESTO PARA TI</p>
+    </header>
+
+    <!-- Nota personalizada -->
+    <div class="nota">
+        <p class="nota__para">PARA <span id="para">ARI</span>,</p>
+        <p class="nota__mensaje" id="mensaje">Estas flores crecen para ti porque me encantas. Y además, estas no se marchitarán, así que tendrás un poquito de mí por mucho tiempo ;) mua</p>
+        <p class="nota__de">DE: <span id="de">Cristian</span></p>
+    </div>
+
+    <button class="musica-btn" id="btnMusica" title="Música">🎵</button>
+    <div id="toast" class="toast"></div>
+
+    <script src="app.js"></script>
+</body>
+</html>
